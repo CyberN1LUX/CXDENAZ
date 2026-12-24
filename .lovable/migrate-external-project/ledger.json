@@ -1,0 +1,5 @@
+[
+ {"capability":"code","source":"preview-please-main.zip (earlier Lovable project)","outcome":"migrate","status":"in_progress","next_action":"finish pages on top of imported base"},
+ {"capability":"schema, records, auth, storage, providers, webhooks, schedules, secrets","source":"none detected (frontend only, mock data in src/lib/api.ts)","outcome":"not applicable","status":"verified","next_action":"none"},
+ {"capability":"verification","source":"-","outcome":"browser check + tests","status":"pending","next_action":"run after build"}
+]

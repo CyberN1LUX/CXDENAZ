@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="CXDENAZ logo">
+  <path d="M100 12 176 56v88l-76 44-76-44V56Z" fill="#2233FF" stroke="#2233FF" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M64 68l36 32-36 32" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112 134h30" stroke="#12D0FF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="138" cy="66" r="13" fill="#41EF96"/>
+</svg>
